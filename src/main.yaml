@@ -13,7 +13,6 @@ $schema: Slideshow
     - 图片:
         https://static.cleword.cn/uploads/0f30c125/TE3UrpjzRuWuBB3xtJXnQ.webp.png
 
-    - 图文:
-        图片: https://res.pandateacher.com/cfxy-19-2019626204216.png
-        文本: 这里还是重点信息，而且它图文并茂
-    - 调用: PPT「故事」
+    - 完课: 
+    - End:
+
