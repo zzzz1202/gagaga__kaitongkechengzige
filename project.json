@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "开通课程资格",
+  "description": "测试链路",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "开通课程资格",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/0f30c125/C2rlE-DlCG1dVVm4I5whR.webp.png"
 }
